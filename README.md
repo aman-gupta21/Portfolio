@@ -11,6 +11,10 @@ npm run dev
 
 Open [http://localhost:5173/portfolio.html](http://localhost:5173/portfolio.html).
 
+## Hosted site
+
+The site is published with GitHub Pages at <https://aman-gupta21.github.io/Portfolio/>. Changes pushed to `main` are built and deployed automatically.
+
 ## Build
 
 ```bash
