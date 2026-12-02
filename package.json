@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "dev": "vite --open /portfolio.html",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@designcodeio/threeui": "^1.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
